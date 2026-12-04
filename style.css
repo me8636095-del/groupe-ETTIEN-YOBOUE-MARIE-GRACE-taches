@@ -8,3 +8,6 @@ h1 { color: #1f4e79; text-align: center; }
 .tache { padding: 10px; border-bottom: 1px solid #ddd; cursor: pointer; }
 .terminee { text-decoration: line-through; color: #888; }
         #compteur { color: #555; font-size: 14px; }
+        #btn-ajouter:hover {
+            background:#1b5e20;
+        }
