@@ -10,3 +10,5 @@ css
  javascript 
  git 
  github 
+ ## 7.installation 
+ cloner le depot github et ouvrir le fichier index.html dans un navigateur 
