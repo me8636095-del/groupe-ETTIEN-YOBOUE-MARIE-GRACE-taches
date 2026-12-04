@@ -1,3 +1,4 @@
+//gestion des taches et du compteur  
 const champ = document.getElementById("nouvelle-tache");
 const bouton = document.getElementById("btn-ajouter");
 const ul = document.getElementById("liste-taches");
